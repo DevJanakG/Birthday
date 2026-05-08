@@ -129,7 +129,7 @@ export default function App() {
   };
 
   return (
-    <div style={{ width: '100vw', height: '100vh', position: 'relative', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '20px' }}>
+    <div style={{ width: '100vw', minHeight: '100vh', overflowX: 'hidden', position: 'relative', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '20px' }}>
 
       {/* ---------------- STAGE 0: CAKE ---------------- */}
       <AnimatePresence>
