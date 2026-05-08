@@ -1,0 +1,92 @@
+:root {
+  --bg-color: #F8F5F0;
+  /* Warm sketchpad paper color */
+  --text-main: #2A2A2A;
+  --card-bg: rgba(255, 255, 255, 0.9);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Courier Prime', monospace;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  overflow: hidden;
+  min-height: 100vh;
+  /* Cute seamless sketchy heart pattern to make it feel full */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cpath d='M20,25.5 C14.5,20.6 12,17.8 12,14.5 C12,12.2 13.9,10.3 16.2,10.3 C17.6,10.3 18.9,11 19.7,12 L20,12.4 L20.3,12 C21.1,11 22.4,10.3 23.8,10.3 C26.1,10.3 28,12.2 28,14.5 C28,17.8 25.5,20.6 20,25.5 Z' fill='%23ff4d4d' opacity='0.3' transform='scale(0.4)'/%3E%3C/svg%3E");
+  background-size: 60px 60px;
+  background-position: 0 0;
+}
+
+/* Beautiful aesthetic handwritten text */
+.handwritten {
+  font-family: 'Caveat', cursive;
+  font-size: clamp(2.5rem, 8vw, 3.5rem);
+  color: #3d3d3d;
+  text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.05);
+  line-height: 1.2;
+}
+
+/* Typewriter text for the letter */
+.typewriter {
+  font-family: 'Courier Prime', monospace;
+  font-size: clamp(0.9rem, 3vw, 1.1rem);
+  line-height: 1.8;
+  color: #333;
+}
+
+/* The Pinterest Letter Card */
+.letter-card {
+  background-color: var(--card-bg);
+  padding: 2rem;
+  border-radius: 2px;
+  /* Less rounded, more paper-like */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08),
+    0 2px 6px rgba(0, 0, 0, 0.04);
+  position: relative;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* Aesthetic minimal buttons */
+.btn-aesthetic {
+  background: transparent;
+  color: var(--text-main);
+  border: 2px solid var(--text-main);
+  padding: 10px 24px;
+  font-family: 'Courier Prime', monospace;
+  font-size: 1rem;
+  border-radius: 8px;
+  /* Slightly rounded for sketchy look */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background-color: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(4px);
+}
+
+.btn-aesthetic:hover {
+  background: var(--text-main);
+  color: var(--bg-color);
+  transform: translateY(-3px) rotate(-1deg);
+  box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.1);
+}
+
+.image-blend {
+  mix-blend-mode: multiply;
+  filter: contrast(1.05) saturate(1.1);
+}
+
+/* Floating texts when heart is clicked */
+.floating-text {
+  position: absolute;
+  font-family: 'Caveat', cursive;
+  font-size: 1.8rem;
+  font-weight: bold;
+  cursor: pointer;
+  white-space: nowrap;
+  z-index: 50;
+}
